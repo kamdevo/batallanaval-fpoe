@@ -1,0 +1,7 @@
+module:com.example.batallanaval
+com.example.batallanaval
+com.example.batallanaval.controller
+com.example.batallanaval.model
+com.example.batallanaval.model.exceptions
+com.example.batallanaval.persistence
+com.example.batallanaval.view
